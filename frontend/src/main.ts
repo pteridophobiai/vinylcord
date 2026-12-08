@@ -31,8 +31,11 @@ app.innerHTML = `
     </div>
     <div class="player-controls">
       <audio id="audio" controls preload="metadata"></audio>
-      <button id="autoplay-toggle" class="autoplay-toggle" type="button" aria-pressed="false">
+      <button id="autoplay-toggle" class="control-toggle" type="button" aria-pressed="false">
         Autoplay Off
+      </button>
+      <button id="shuffle-toggle" class="control-toggle" type="button" aria-pressed="false">
+        Shuffle Off
       </button>
     </div>
   </section>
@@ -55,18 +58,20 @@ const currentTitle = document.querySelector<HTMLHeadingElement>('#current-title'
 const currentDetails = document.querySelector<HTMLParagraphElement>('#current-details')!
 const cover = document.querySelector<HTMLDivElement>('#cover')!
 const autoplayToggle = document.querySelector<HTMLButtonElement>('#autoplay-toggle')!
+const shuffleToggle = document.querySelector<HTMLButtonElement>('#shuffle-toggle')!
 
 let tracks: Track[] = []
-let currentTrackIndex = -1
 let autoplayEnabled = false
+let shuffleEnabled = false
+let currentlyPlayingTrackId: string | null = null
 
 function formatSize(bytes: number): string {
   if (bytes < 1_000_000) return `${Math.round(bytes / 1_000)} KB`
   return `${(bytes / 1_000_000).toFixed(1)} MB`
 }
 
-function playTrack(track: Track, index: number): void {
-  currentTrackIndex = index
+function playTrack(track: Track): void {
+  currentlyPlayingTrackId = track.id
   currentTitle.textContent = track.title || track.fileName
   currentDetails.textContent = [track.artist, track.album].filter(Boolean).join(' · ') || 'No additional details'
   cover.style.backgroundImage = `url("${track.artworkUrl}")`
@@ -77,17 +82,40 @@ function playTrack(track: Track, index: number): void {
   })
 }
 
+function shuffleTracks(): void {
+  const currentTrackIndex = tracks.findIndex(track => track.id === currentlyPlayingTrackId)
+  const currentTrack = currentTrackIndex >= 0 ? tracks.splice(currentTrackIndex, 1)[0] : undefined
+
+  for (let i = tracks.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[tracks[i], tracks[j]] = [tracks[j], tracks[i]]
+  }
+
+  if (currentTrack) tracks.unshift(currentTrack)
+}
+
 autoplayToggle.addEventListener('click', () => {
   autoplayEnabled = !autoplayEnabled
   autoplayToggle.setAttribute('aria-pressed', String(autoplayEnabled))
   autoplayToggle.textContent = `Autoplay ${autoplayEnabled ? 'On' : 'Off'}`
 })
 
-audio.addEventListener('ended', () => {
-  const nextTrackIndex = currentTrackIndex + 1
-  if (!autoplayEnabled || nextTrackIndex >= tracks.length) return
+shuffleToggle.addEventListener('click', () => {
+  shuffleEnabled = !shuffleEnabled
+  shuffleToggle.setAttribute('aria-pressed', String(shuffleEnabled))
+  shuffleToggle.textContent = `Shuffle ${shuffleEnabled ? 'On' : 'Off'}`
 
-  playTrack(tracks[nextTrackIndex], nextTrackIndex)
+  loadTracks()
+})
+
+
+
+audio.addEventListener('ended', () => {
+  const currentIndex = tracks.findIndex(track => track.id === currentlyPlayingTrackId)
+  const nextTrackIndex = currentIndex + 1
+  if (!autoplayEnabled || currentIndex < 0 || nextTrackIndex >= tracks.length) return
+
+  playTrack(tracks[nextTrackIndex])
 })
 
 async function loadTracks(): Promise<void> {
@@ -103,8 +131,14 @@ async function loadTracks(): Promise<void> {
       return
     }
 
+
     trackList.replaceChildren()
-    tracks.forEach((track, index) => {
+
+    if (shuffleEnabled) {
+      shuffleTracks()     
+    }
+
+    tracks.forEach(track => {
       const row = document.createElement('button')
       row.type = 'button'
       row.className = 'track-row'
@@ -133,7 +167,7 @@ async function loadTracks(): Promise<void> {
       size.textContent = formatSize(track.sizeBytes)
 
       row.append(smallCover, main, artist, album, size)
-      row.addEventListener('click', () => playTrack(track, index))
+      row.addEventListener('click', () => playTrack(track))
       trackList.append(row)
     })
   } catch (error) {

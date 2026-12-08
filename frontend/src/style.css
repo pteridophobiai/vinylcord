@@ -68,7 +68,7 @@ h1 { margin-bottom: 0; font-size: 44px; }
 
 .player audio { width: 100%; }
 
-.autoplay-toggle {
+.control-toggle {
   flex: 0 0 auto;
   border: 1px solid #697383;
   border-radius: 999px;
@@ -78,12 +78,13 @@ h1 { margin-bottom: 0; font-size: 44px; }
   cursor: pointer;
 }
 
-.autoplay-toggle[aria-pressed="true"] {
+
+.control-toggle[aria-pressed="true"] {
   border-color: #bac2cc;
   background: #303a46;
 }
 
-.autoplay-toggle:focus-visible {
+.control-toggle:focus-visible {
   outline: 2px solid white;
   outline-offset: 3px;
 }
