@@ -2836,3 +2836,230 @@ Identify and stop the process that's listening on port 8443 or configure this ap
 2026-12-07T16:06:58.881-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-10] org.jaudiotagger.tag.id3                 : 17 Julia.mp3:Found padding starting at:633
 2026-12-07T16:06:58.881-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-10] org.jaudiotagger.tag.id3                 : 17 Yes It Is.mp3:Found padding starting at:276
 2026-12-07T16:06:58.882-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-10] org.jaudiotagger.tag.id3                 : 18 I'm Down.mp3:Found padding starting at:274
+2026-12-07T16:09:43.018-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 01 A Hard Day's Night.mp3:Found padding starting at:286
+2026-12-07T16:09:43.032-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-4] org.jaudiotagger.tag.id3                 : 01 Birthday.mp3:Found padding starting at:599
+2026-12-07T16:09:43.033-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 01 Back In The U.S.S.R..mp3:Found padding starting at:647
+2026-12-07T16:09:43.034-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 01 Birthday.mp3:Found padding starting at:599
+2026-12-07T16:09:43.070-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 01 Come Together.mp3:Found padding starting at:702
+2026-12-07T16:09:43.077-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 01 Day Tripper.mp3:Found padding starting at:279
+2026-12-07T16:09:43.092-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 01 Drive My Car.mp3:Found padding starting at:279
+2026-12-07T16:09:43.108-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 01 Help!.mp3:Found padding starting at:27897
+2026-12-07T16:09:43.117-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 01 I Saw Her Standing There.mp3:Found padding starting at:719
+2026-12-07T16:09:43.129-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 01 It Won't Be Long.mp3:Found padding starting at:297
+2026-12-07T16:09:43.178-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 01 Love Me Do.mp3:Found padding starting at:277
+2026-12-07T16:09:43.185-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 01 Magical Mystery Tour.mp3:Found padding starting at:719
+2026-12-07T16:09:43.199-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 01 No Reply.mp3:Found padding starting at:281
+2026-12-07T16:09:43.212-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 01 Sgt Peppers Lonely Hearts Club Band.mp3:Found padding starting at:339
+2026-12-07T16:09:43.227-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 01 Taxman.mp3:Found padding starting at:261
+2026-12-07T16:09:43.255-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 01 Two Of Us.mp3:Found padding starting at:697
+2026-12-07T16:09:43.272-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 01 Yellow Submarine.mp3:Found padding starting at:297
+2026-12-07T16:09:43.280-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 02 All I've Got To Do.mp3:Found padding starting at:301
+2026-12-07T16:09:43.292-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 02 Dear Prudence.mp3:Found padding starting at:640
+2026-12-07T16:09:43.302-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 02 Dig A Pony.mp3:Found padding starting at:698
+2026-12-07T16:09:43.311-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 02 Eleanor Rigby.mp3:Found padding starting at:275
+2026-12-07T16:09:43.329-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 02 From Me To You.mp3:Found padding starting at:285
+2026-12-07T16:09:43.344-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 02 I Should Have Known Better.mp3:Found padding starting at:302
+2026-12-07T16:09:43.360-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 02 I'm A Loser.mp3:Found padding starting at:287
+2026-12-07T16:09:43.364-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 02 Misery.mp3:Found padding starting at:701
+2026-12-07T16:09:43.377-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 02 Norwegian Wood (The Bird Has Flown).mp3:Found padding starting at:325
+2026-12-07T16:09:43.387-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 02 Only A Northern Song.mp3:Found padding starting at:305
+2026-12-07T16:09:43.398-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 02 Something.mp3:Found padding starting at:687
+2026-12-07T16:09:43.419-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 02 The Fool On The Hill.mp3:Found padding starting at:719
+2026-12-07T16:09:43.435-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 02 The Night Before.mp3:Found padding starting at:27908
+2026-12-07T16:09:43.443-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 02 We Can Work It Out.mp3:Found padding starting at:293
+2026-12-07T16:09:43.456-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 02 With A Little Help From My Friends.mp3:Found padding starting at:337
+2026-12-07T16:09:43.466-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 02 Yer Blues.mp3:Found padding starting at:600
+2026-12-07T16:09:43.474-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 03 Across The Universe.mp3:Found padding starting at:707
+2026-12-07T16:09:43.487-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 03 All My Loving.mp3:Found padding starting at:291
+2026-12-07T16:09:43.502-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 03 All Together Now.mp3:Found padding starting at:297
+2026-12-07T16:09:43.511-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 03 Anna (Go To Him).mp3:Found padding starting at:701
+2026-12-07T16:09:43.525-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 03 Baby's In Black.mp3:Found padding starting at:295
+2026-12-07T16:09:43.538-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 03 Flying.mp3:Found padding starting at:733
+2026-12-07T16:09:43.549-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 03 Glass Onion.mp3:Found padding starting at:273
+2026-12-07T16:09:43.562-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 03 I'm Only Sleeping.mp3:Found padding starting at:283
+2026-12-07T16:09:43.562-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 03 If I Fell.mp3:Found padding starting at:268
+2026-12-07T16:09:43.569-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 03 Lucy In The Sky With Diamonds.mp3:Found padding starting at:327
+2026-12-07T16:09:43.575-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 03 Maxwell's Silver Hammer.mp3:Found padding starting at:712
+2026-12-07T16:09:43.587-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 03 Mother Nature's Son.mp3:Found padding starting at:610
+2026-12-07T16:09:43.606-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 03 Paperback Writer.mp3:Found padding starting at:289
+2026-12-07T16:09:43.615-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 03 Thank You Girl.mp3:Found padding starting at:285
+2026-12-07T16:09:43.621-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 03 You Won't See Me.mp3:Found padding starting at:287
+2026-12-07T16:09:43.635-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 03 You've Got To Hide Your Love Away.mp3:Found padding starting at:27925
+2026-12-07T16:09:43.639-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 04 Blue Jay Way.mp3:Found padding starting at:700
+2026-12-07T16:09:43.648-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 04 Chains.mp3:Found padding starting at:699
+2026-12-07T16:09:43.661-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 04 Don't Bother Me.mp3:Found padding starting at:295
+2026-12-07T16:09:43.671-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 04 Everybody's Got Something To Hide Except Me And My Monkey.mp3:Found padding starting at:648
+2026-12-07T16:09:43.686-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 04 Getting Better.mp3:Found padding starting at:297
+2026-12-07T16:09:43.698-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 04 Hey Bulldog.mp3:Found padding starting at:287
+2026-12-07T16:09:43.715-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 04 I Me Mine.mp3:Found padding starting at:686
+2026-12-07T16:09:43.727-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 04 I Need You.mp3:Found padding starting at:27891
+2026-12-07T16:09:43.750-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 04 I'm Happy Just To Dance With You.mp3:Found padding starting at:314
+2026-12-07T16:09:43.766-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 04 Love You To.mp3:Found padding starting at:271
+2026-12-07T16:09:43.772-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 04 Nowhere Man.mp3:Found padding starting at:277
+2026-12-07T16:09:43.787-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 04 Ob-La-Di, Ob-La-Da.mp3:Found padding starting at:287
+2026-12-07T16:09:43.813-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 04 Oh! Darling.mp3:Found padding starting at:700
+2026-12-07T16:09:43.818-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 04 Rain.mp3:Found padding starting at:265
+2026-12-07T16:09:43.827-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 04 Rock And Roll Music.mp3:Found padding starting at:303
+2026-12-07T16:09:43.839-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 04 She Loves You.mp3:Found padding starting at:283
+2026-12-07T16:09:43.855-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 05 And I Love Her.mp3:Found padding starting at:278
+2026-12-07T16:09:43.860-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 05 Another Girl.mp3:Found padding starting at:27904
+2026-12-07T16:09:43.873-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 05 Boys.mp3:Found padding starting at:697
+2026-12-07T16:09:43.886-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 05 Dig It.mp3:Found padding starting at:721
+2026-12-07T16:09:43.890-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 05 Fixing A Hole.mp3:Found padding starting at:295
+2026-12-07T16:09:43.904-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 05 Here, There And Everywhere.mp3:Found padding starting at:301
+2026-12-07T16:09:43.907-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 05 I'll Follow The Sun.mp3:Found padding starting at:303
+2026-12-07T16:09:43.925-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 05 I'll Get You.mp3:Found padding starting at:281
+2026-12-07T16:09:43.944-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 05 It's All Too Much.mp3:Found padding starting at:299
+2026-12-07T16:09:43.962-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 05 Lady Madonna.mp3:Found padding starting at:281
+2026-12-07T16:09:43.974-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 05 Little Me.mp3:Found padding starting at:283
+2026-12-07T16:09:43.979-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 05 Octopus's Garden.mp3:Found padding starting at:698
+2026-12-07T16:09:43.990-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 05 Sexy Sadie.mp3:Found padding starting at:601
+2026-12-07T16:09:43.998-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 05 Think For Yourself.mp3:Found padding starting at:291
+2026-12-07T16:09:44.006-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 05 Wild Honey Pie.mp3:Found padding starting at:278
+2026-12-07T16:09:44.023-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 05 Your Mother Should Know.mp3:Found padding starting at:722
+2026-12-07T16:09:44.035-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 06 All You Need Is Love.mp3:Found padding starting at:305
+2026-12-07T16:09:44.046-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 06 Ask Me Why.mp3:Found padding starting at:705
+2026-12-07T16:09:44.059-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 06 Helter Skelter.mp3:Found padding starting at:605
+2026-12-07T16:09:44.070-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 06 I Am The Walrus.mp3:Found padding starting at:714
+2026-12-07T16:09:44.074-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 06 I Want To Hold Your Hand.mp3:Found padding starting at:305
+2026-12-07T16:09:44.081-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 06 I Want You (She's So Heavy).mp3:Found padding starting at:716
+2026-12-07T16:09:44.089-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 06 Let It Be.mp3:Found padding starting at:697
+2026-12-07T16:09:44.097-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 06 Mr. Moonlight.mp3:Found padding starting at:291
+2026-12-07T16:09:44.110-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 06 She's Leaving Home.mp3:Found padding starting at:305
+2026-12-07T16:09:44.119-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 06 Tell Me Why.mp3:Found padding starting at:272
+2026-12-07T16:09:44.127-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 06 The Continuing Story Of Bungalow Bill.mp3:Found padding starting at:664
+2026-12-07T16:09:44.137-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 06 The Inner Light.mp3:Found padding starting at:287
+2026-12-07T16:09:44.142-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 06 The Word.mp3:Found padding starting at:271
+2026-12-07T16:09:44.151-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 06 Till There Was You.mp3:Found padding starting at:301
+2026-12-07T16:09:44.167-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 06 Yellow Submarine.mp3:Found padding starting at:281
+2026-12-07T16:09:44.173-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 06 You're Going To Lose That Girl.mp3:Found padding starting at:27922
+2026-12-07T16:09:44.182-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 07 Being For The Benefit Of Mr Kite.mp3:Found padding starting at:333
+2026-12-07T16:09:44.197-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 07 Can't Buy Me Love.mp3:Found padding starting at:284
+2026-12-07T16:09:44.206-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 07 Hello Goodbye.mp3:Found padding starting at:712
+2026-12-07T16:09:44.221-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 07 Here Comes The Sun.mp3:Found padding starting at:696
+2026-12-07T16:09:44.234-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 07 Hey Jude.mp3:Found padding starting at:273
+2026-12-07T16:09:44.242-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 07 Long, Long, Long.mp3:Found padding starting at:596
+2026-12-07T16:09:44.259-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 07 Maggie Mae.mp3:Found padding starting at:682
+2026-12-07T16:09:44.268-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 07 Medley_ A. Kansas City B. Hey, Hey, Hey, Hey.mp3:Found padding starting at:353
+2026-12-07T16:09:44.282-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 07 Michelle.mp3:Found padding starting at:271
+2026-12-07T16:09:44.299-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 07 Pepperland.mp3:Found padding starting at:285
+2026-12-07T16:09:44.304-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 07 Please Mister Postman.mp3:Found padding starting at:307
+2026-12-07T16:09:44.318-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 07 Please Please Me.mp3:Found padding starting at:711
+2026-12-07T16:09:44.327-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 07 She Said She Said.mp3:Found padding starting at:283
+2026-12-07T16:09:44.339-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 07 This Boy.mp3:Found padding starting at:273
+2026-12-07T16:09:44.347-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 07 Ticket To Ride.mp3:Found padding starting at:27906
+2026-12-07T16:09:44.354-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 07 While My Guitar Gently Weeps.mp3:Found padding starting at:655
+2026-12-07T16:09:44.364-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 08 Act Naturally.mp3:Found padding starting at:27907
+2026-12-07T16:09:44.373-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 08 Any Time At All.mp3:Found padding starting at:280
+2026-12-07T16:09:44.387-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 08 Because.mp3:Found padding starting at:696
+2026-12-07T16:09:44.391-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 08 Eight Days A Week.mp3:Found padding starting at:299
+2026-12-07T16:09:44.407-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 08 Good Day Sunshine.mp3:Found padding starting at:283
+2026-12-07T16:09:44.422-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 08 Happiness Is A Warm Gun.mp3:Found padding starting at:650
+2026-12-07T16:09:44.430-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 08 I've Got A Feeling.mp3:Found padding starting at:706
+2026-12-07T16:09:44.442-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 08 Komm, Gib Mir Deine Hand.mp3:Found padding starting at:305
+2026-12-07T16:09:44.455-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 08 Love Me Do.mp3:Found padding starting at:705
+2026-12-07T16:09:44.471-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 08 Revolution 1.mp3:Found padding starting at:603
+2026-12-07T16:09:44.482-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 08 Revolution.mp3:Found padding starting at:277
+2026-12-07T16:09:44.495-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 08 Roll Over Beethoven.mp3:Found padding starting at:303
+2026-12-07T16:09:44.506-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 08 Sea Of Time.mp3:Found padding starting at:287
+2026-12-07T16:09:44.521-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 08 Strawberry Fields Forever.mp3:Found padding starting at:724
+2026-12-07T16:09:44.527-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 08 What Goes On.mp3:Found padding starting at:279
+2026-12-07T16:09:44.538-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 08 Within You Without You.mp3:Found padding starting at:313
+2026-12-07T16:09:44.546-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 09 And Your Bird Can Sing.mp3:Found padding starting at:293
+2026-12-07T16:09:44.556-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 09 Get Back.mp3:Found padding starting at:273
+2026-12-07T16:09:44.569-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 09 Girl.mp3:Found padding starting at:263
+2026-12-07T16:09:44.581-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 09 Hold Me Tight.mp3:Found padding starting at:291
+2026-12-07T16:09:44.597-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 09 Honey Pie.mp3:Found padding starting at:600
+2026-12-07T16:09:44.609-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 09 I'll Cry Instead.mp3:Found padding starting at:282
+2026-12-07T16:09:44.614-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 09 It's Only Love.mp3:Found padding starting at:27906
+2026-12-07T16:09:44.621-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 09 Martha My Dear.mp3:Found padding starting at:641
+2026-12-07T16:09:44.666-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 09 One After 909.mp3:Found padding starting at:701
+2026-12-07T16:09:44.683-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 09 P.S. I Love You.mp3:Found padding starting at:710
+2026-12-07T16:09:44.693-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 09 Penny Lane.mp3:Found padding starting at:709
+2026-12-07T16:09:44.709-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 09 Sea Of Holes.mp3:Found padding starting at:289
+2026-12-07T16:09:44.725-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 09 Sie Liebt Dich.mp3:Found padding starting at:285
+2026-12-07T16:09:44.737-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 09 When I'm Sixty-Four.mp3:Found padding starting at:307
+2026-12-07T16:09:44.744-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 09 Words Of Love.mp3:Found padding starting at:291
+2026-12-07T16:09:44.757-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 09 You Never Give Me Your Money.mp3:Found padding starting at:717
+2026-12-07T16:09:44.767-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 10 Baby It's You.mp3:Found padding starting at:707
+2026-12-07T16:09:44.786-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 10 Baby You're A Rich Man.mp3:Found padding starting at:722
+2026-12-07T16:09:44.793-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 10 Don't Let Me Down.mp3:Found padding starting at:292
+2026-12-07T16:09:44.808-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 10 For No One.mp3:Found padding starting at:270
+2026-12-07T16:09:44.822-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 10 Honey Don't.mp3:Found padding starting at:288
+2026-12-07T16:09:44.840-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 10 I'm Looking Through You.mp3:Found padding starting at:302
+2026-12-07T16:09:44.881-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 10 I'm So Tired.mp3:Found padding starting at:640
+2026-12-07T16:09:44.888-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 10 Long Tall Sally.mp3:Found padding starting at:288
+2026-12-07T16:09:44.901-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 10 Lovely Rita.mp3:Found padding starting at:292
+2026-12-07T16:09:44.915-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 10 Savoy Truffle.mp3:Found padding starting at:594
+2026-12-07T16:09:44.928-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 10 Sea Of Monsters.mp3:Found padding starting at:296
+2026-12-07T16:09:44.937-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 10 Sun King.mp3:Found padding starting at:698
+2026-12-07T16:09:44.950-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 10 The Long And Winding Road.mp3:Found padding starting at:714
+2026-12-07T16:09:44.959-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 10 Things We Said Today.mp3:Found padding starting at:291
+2026-12-07T16:09:44.967-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 10 You Like Me Too Much.mp3:Found padding starting at:27902
+2026-12-07T16:09:44.977-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 10 You Really Got A Hold On Me.mp3:Found padding starting at:320
+2026-12-07T16:09:44.987-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 11 All You Need Is Love.mp3:Found padding starting at:720
+2026-12-07T16:09:44.994-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 11 Blackbird.mp3:Found padding starting at:637
+2026-12-07T16:09:45.009-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 11 Cry Baby Cry.mp3:Found padding starting at:604
+2026-12-07T16:09:45.023-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 11 Do You Want To Know A Secret.mp3:Found padding starting at:724
+2026-12-07T16:09:45.031-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 11 Doctor Robert.mp3:Found padding starting at:276
+2026-12-07T16:09:45.058-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 11 Every Little Thing.mp3:Found padding starting at:302
+2026-12-07T16:09:45.068-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 11 For You Blue.mp3:Found padding starting at:690
+2026-12-07T16:09:45.077-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 11 Good Morning Good Morning.mp3:Found padding starting at:320
+2026-12-07T16:09:45.086-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 11 I Call Your Name.mp3:Found padding starting at:290
+2026-12-07T16:09:45.096-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 11 I Wanna Be Your Man.mp3:Found padding starting at:304
+2026-12-07T16:09:45.111-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 11 In My Life.mp3:Found padding starting at:276
+2026-12-07T16:09:45.121-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 11 March Of The Meanies.mp3:Found padding starting at:306
+2026-12-07T16:09:45.130-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 11 Mean Mr. Mustard.mp3:Found padding starting at:705
+2026-12-07T16:09:45.141-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 11 Tell Me What You See.mp3:Found padding starting at:27913
+2026-12-07T16:09:45.153-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 11 The Ballad Of John And Yoko.mp3:Found padding starting at:312
+2026-12-07T16:09:45.187-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 11 When I Get Home.mp3:Found padding starting at:281
+2026-12-07T16:09:45.208-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 12 A Taste Of Honey.mp3:Found padding starting at:708
+2026-12-07T16:09:45.226-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 12 Devil In Her Heart.mp3:Found padding starting at:302
+2026-12-07T16:09:45.241-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 12 Get Back.mp3:Found padding starting at:697
+2026-12-07T16:09:45.252-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 12 I Don't Want To Spoil The Party.mp3:Found padding starting at:328
+2026-12-07T16:09:45.267-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 12 I Want To Tell You.mp3:Found padding starting at:286
+2026-12-07T16:09:45.283-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 12 I`ve Just Seen A Face.mp3:Found padding starting at:27914
+2026-12-07T16:09:45.298-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 12 Old Brown Shoe.mp3:Found padding starting at:286
+2026-12-07T16:09:45.311-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 12 Pepperland Laid Waste.mp3:Found padding starting at:308
+2026-12-07T16:09:45.325-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 12 Piggies.mp3:Found padding starting at:635
+2026-12-07T16:09:45.342-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 12 Polythene Pam.mp3:Found padding starting at:702
+2026-12-07T16:09:45.354-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 12 Revolution 9.mp3:Found padding starting at:604
+2026-12-07T16:09:45.360-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 12 Sgt Peppers..(Reprise).mp3:Found padding starting at:313
+2026-12-07T16:09:45.368-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 12 Slow Down.mp3:Found padding starting at:276
+2026-12-07T16:09:45.377-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 12 Wait.mp3:Found padding starting at:264
+2026-12-07T16:09:45.391-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 12 You Can't Do That.mp3:Found padding starting at:285
+2026-12-07T16:09:45.405-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 13 A Day In The Life.mp3:Found padding starting at:304
+2026-12-07T16:09:45.418-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 13 Across The Universe.mp3:Found padding starting at:296
+2026-12-07T16:09:45.429-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 13 Good Night.mp3:Found padding starting at:602
+2026-12-07T16:09:45.434-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 13 Got To Get You Into My Life.mp3:Found padding starting at:304
+2026-12-07T16:09:45.451-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 13 I'll Be Back.mp3:Found padding starting at:275
+2026-12-07T16:09:45.458-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 13 If I Needed Someone.mp3:Found padding starting at:294
+2026-12-07T16:09:45.462-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 13 Matchbox.mp3:Found padding starting at:274
+2026-12-07T16:09:45.469-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 13 Not A Second Time.mp3:Found padding starting at:300
+2026-12-07T16:09:45.484-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 13 Rocky Raccoon.mp3:Found padding starting at:641
+2026-12-07T16:09:45.499-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 13 She Came In Through The Bathroom Window.mp3:Found padding starting at:729
+2026-12-07T16:09:45.511-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 13 There's A Place.mp3:Found padding starting at:711
+2026-12-07T16:09:45.524-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 13 What You're Doing.mp3:Found padding starting at:300
+2026-12-07T16:09:45.533-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 13 Yellow Submarine In Pepperland.mp3:Found padding starting at:326
+2026-12-07T16:09:45.548-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 13 Yesterday.mp3:Found padding starting at:27902
+2026-12-07T16:09:45.563-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 14 Dizzy Miss Lizzy.mp3:Found padding starting at:27897
+2026-12-07T16:09:45.571-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 14 Don't Pass Me By.mp3:Found padding starting at:644
+2026-12-07T16:09:45.583-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 14 Everybody's Trying To Be My Baby.mp3:Found padding starting at:330
+2026-12-07T16:09:45.616-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 14 Golden Slumbers.mp3:Found padding starting at:704
+2026-12-07T16:09:45.642-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 14 I Feel Fine.mp3:Found padding starting at:280
+2026-12-07T16:09:45.650-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 14 Let It Be.mp3:Found padding starting at:276
+2026-12-07T16:09:45.661-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 14 Money (That's What I Want).mp3:Found padding starting at:318
+2026-12-07T16:09:45.671-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 14 Run For Your Life.mp3:Found padding starting at:290
+2026-12-07T16:09:45.683-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 14 Tomorrow Never Knows.mp3:Found padding starting at:290
+2026-12-07T16:09:45.696-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 14 Twist And Shout.mp3:Found padding starting at:709
+2026-12-07T16:09:45.710-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 15 Carry That Weight.mp3:Found padding starting at:706
+2026-12-07T16:09:45.714-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 15 She's A Woman.mp3:Found padding starting at:284
+2026-12-07T16:09:45.728-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 15 Why Don't We Do It In The Road_.mp3:Found padding starting at:659
+2026-12-07T16:09:45.737-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 15 You Know My Name (Look Up The Number).mp3:Found padding starting at:332
+2026-12-07T16:09:45.749-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 16 Bad Boy.mp3:Found padding starting at:272
+2026-12-07T16:09:45.763-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 16 I Will.mp3:Found padding starting at:634
+2026-12-07T16:09:45.768-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 16 The End.mp3:Found padding starting at:697
+2026-12-07T16:09:45.777-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 17 Her Majesty.mp3:Found padding starting at:700
+2026-12-07T16:09:45.789-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 17 Julia.mp3:Found padding starting at:633
+2026-12-07T16:09:45.803-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 17 Yes It Is.mp3:Found padding starting at:276
+2026-12-07T16:09:45.810-08:00  INFO 17364 --- [music-library] [https-jsse-nio-127.0.0.1-8443-exec-8] org.jaudiotagger.tag.id3                 : 18 I'm Down.mp3:Found padding starting at:274
